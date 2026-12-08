@@ -64,7 +64,7 @@
   }));
 
   const scale = document.querySelector('#recipe-scale');
-  if (scale) {
+  if (scale && document.querySelector('.ingredients-list [data-quantity]')) {
     const factorInput = document.querySelector('#scale-factor');
     const slider = document.querySelector('#scale-slider');
     const status = document.querySelector('#scale-status');

@@ -151,8 +151,15 @@ test('every EN/DE recipe scales structured baselines and resets byte-exactly at 
       const before = document.querySelector('.ingredients-list').innerHTML;
       const method = document.querySelector('.method-list').innerHTML;
       const numbers = [...document.querySelectorAll('.ingredients-list [data-quantity]')];
-      assert.ok(numbers.length > 0);
       vm.runInNewContext(script, {document, window, URL, navigator:{language:'en'}});
+      if (document.querySelector('#recipe-scale').dataset.recipeSlug === 'homemade-tempeh') {
+        assert.equal(numbers.length, 0);
+        assert.equal(document.querySelector('#scale-controls').hidden, true);
+        assert.equal(document.querySelector('.ingredients-list').innerHTML, before);
+        assert.equal(document.querySelector('.method-list').innerHTML, method);
+        continue;
+      }
+      assert.ok(numbers.length > 0);
       const input = document.querySelector('#scale-factor');
       input.value='2'; input.dispatchEvent(new window.Event('input'));
       for (const number of numbers) {

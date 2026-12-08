@@ -37,6 +37,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Savoury
 
+- [Homemade Tempeh](homemade-tempeh.md) — Wendy the Food Scientist
 - [Homemade Chicken Sausage](homemade-chicken-sausage.md) — Karina Rooxx
 - [Lebanese-Style Baba Ghanoush](lebanese-style-baba-ghanoush.md) — Chef Mike (Detroit 75 Kitchen)
 - [Creamy Skyr-Pesto Penne with Chicken](skyr-pesto-chicken-penne.md) — Gabel und Kompass (inspired by Arda Saatçi)
