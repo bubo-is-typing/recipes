@@ -37,6 +37,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Savoury
 
+- [Creamy Hummus](creamy-hummus.md) — Chef Mike (Detroit 75 Kitchen)
 - [Homemade Tempeh](homemade-tempeh.md) — Wendy the Food Scientist
 - [Homemade Chicken Sausage](homemade-chicken-sausage.md) — Karina Rooxx
 - [Lebanese-Style Baba Ghanoush](lebanese-style-baba-ghanoush.md) — Chef Mike (Detroit 75 Kitchen)
