@@ -38,6 +38,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Savoury
 
+- [Egg White Chicken Wrap with Creamy Dill Sauce](egg-white-chicken-wrap.md) — Madelaine Rascan
 - [Creamy Hummus](creamy-hummus.md) — Chef Mike (Detroit 75 Kitchen)
 - [Homemade Tempeh](homemade-tempeh.md) — Wendy the Food Scientist
 - [Homemade Chicken Sausage](homemade-chicken-sausage.md) — Karina Rooxx
