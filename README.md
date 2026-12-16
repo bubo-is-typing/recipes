@@ -39,6 +39,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Savoury
 
+- [Roasted Carrot Ribbons with Soy-Maple Glaze](roasted-carrot-ribbons.md) — Charles Kim (Chef Fatty)
 - [Egg White Chicken Wrap with Creamy Dill Sauce](egg-white-chicken-wrap.md) — Madelaine Rascan
 - [Creamy Hummus](creamy-hummus.md) — Chef Mike (Detroit 75 Kitchen)
 - [Homemade Tempeh](homemade-tempeh.md) — Wendy the Food Scientist
