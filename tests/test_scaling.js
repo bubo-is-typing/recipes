@@ -141,7 +141,7 @@ test('numeric editing does not rewrite valid input mid-keystroke', () => {
 
 test('every EN/DE recipe scales structured baselines and resets byte-exactly at both site bases', () => {
   for (const base of ['/', '/recipes/']) {
-    const pages = JSON.parse(execFileSync('python3', ['-c', `import build,json; from pathlib import Path; print(json.dumps([build.build_recipe(build.parse_recipe(p), locale) for locale, folder in [('en', Path('.')), ('de-CH', Path('de'))] for p in sorted(folder.glob('*.md')) if p.name != 'README.md']))`], {encoding:'utf8', env:{...process.env, SITE_BASE_URL:base}}));
+    const pages = JSON.parse(execFileSync('python3', ['-c', `import build,json; from pathlib import Path; print(json.dumps([build.build_recipe(build.parse_recipe(p), locale) for locale, folder in [('en', Path('.')), ('de-CH', Path('de'))] for p in sorted(folder.glob('*.md')) if p.name != 'README.md']))`], {encoding:'utf8', maxBuffer: 16 * 1024 * 1024, env:{...process.env, SITE_BASE_URL:base}}));
     assert.ok(pages.length > 60);
     for (const html of pages) {
       const {document, window} = parseHTML(html);

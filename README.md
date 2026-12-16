@@ -17,6 +17,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Desserts
 
+- [Spelt and Quark Apple Turnovers](spelt-quark-apple-turnovers.md) — Jelly12h
 - [Boiled-Egg Chocolate Pudding with Dates](boiled-egg-chocolate-pudding.md) — Ralston D'Souza (adapted from @eat.haga)
 - [Three-Ingredient Chocolate Mousse](three-ingredient-chocolate-mousse.md) — Matt West (recipe credit to @withdanielhan)
 - [Snickers-Style Date and Peanut Butter Chia Bowl](snickers-style-date-peanut-butter-chia-bowl.md) — Stefan Bodegrajac (inspired by @Jessespt)
