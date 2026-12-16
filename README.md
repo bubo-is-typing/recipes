@@ -4,6 +4,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Breakfast
 
+- [Chef Mike’s Shakshuka](chef-mike-shakshuka.md) — Chef Mike Nassar (Detroit 75 Kitchen)
 - [Cookie Dough Blended Oats with Dark Chocolate Shell](cookie-dough-blended-oats.md) — Ralston D'Souza (adapted from Broccoli Mum)
 - [Snickers-Style Chocolate and Peanut Spread](snickers-style-chocolate-peanut-spread.md) — Benne Benzing (@bennebenzing)
 - [Five-Ingredient Homemade Nutella-Style Spread](homemade-nutella-style-spread.md) — FirstTakeHadrian (inspired by @susan.healthy)
@@ -16,6 +17,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Desserts
 
+- [Boiled-Egg Chocolate Pudding with Dates](boiled-egg-chocolate-pudding.md) — Ralston D'Souza (adapted from @eat.haga)
 - [Three-Ingredient Chocolate Mousse](three-ingredient-chocolate-mousse.md) — Matt West (recipe credit to @withdanielhan)
 - [Snickers-Style Date and Peanut Butter Chia Bowl](snickers-style-date-peanut-butter-chia-bowl.md) — Stefan Bodegrajac (inspired by @Jessespt)
 - [High-Protein Chocolate Date Chia Mousse](chocolate-date-chia-mousse.md) — Adam Hoad (demonstrated by James White)

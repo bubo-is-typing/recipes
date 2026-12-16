@@ -152,7 +152,7 @@ test('every EN/DE recipe scales structured baselines and resets byte-exactly at 
       const method = document.querySelector('.method-list').innerHTML;
       const numbers = [...document.querySelectorAll('.ingredients-list [data-quantity]')];
       vm.runInNewContext(script, {document, window, URL, navigator:{language:'en'}});
-      if (document.querySelector('#recipe-scale').dataset.recipeSlug === 'homemade-tempeh') {
+      if (['chef-mike-shakshuka', 'homemade-tempeh'].includes(document.querySelector('#recipe-scale').dataset.recipeSlug)) {
         assert.equal(numbers.length, 0);
         assert.equal(document.querySelector('#scale-controls').hidden, true);
         assert.equal(document.querySelector('.ingredients-list').innerHTML, before);
