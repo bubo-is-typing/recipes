@@ -4,6 +4,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Breakfast
 
+- [Cookie Dough Blended Oats with Dark Chocolate Shell](cookie-dough-blended-oats.md) — Ralston D'Souza (adapted from Broccoli Mum)
 - [Snickers-Style Chocolate and Peanut Spread](snickers-style-chocolate-peanut-spread.md) — Benne Benzing (@bennebenzing)
 - [Five-Ingredient Homemade Nutella-Style Spread](homemade-nutella-style-spread.md) — FirstTakeHadrian (inspired by @susan.healthy)
 - [Epicurious Fluffy Pancakes](epicurious-fluffy-pancakes.md) — Frank Proto (Epicurious)
