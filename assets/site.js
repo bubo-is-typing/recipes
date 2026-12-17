@@ -102,12 +102,47 @@
 
   document.querySelector('#print-recipe')?.addEventListener('click', () => window.print());
 
+  let screenLock;
+  let requestingScreenLock = false;
+  let screenLockGeneration = 0;
+  const shouldKeepScreenAwake = () => document.visibilityState === 'visible' && document.body.classList.contains('cook-mode');
+  const releaseScreenLock = async () => {
+    screenLockGeneration++;
+    const lock = screenLock;
+    screenLock = undefined;
+    try { if (lock && !lock.released) await lock.release(); } catch { /* The browser controls the lock. */ }
+  };
+  const requestScreenLock = async () => {
+    if (!shouldKeepScreenAwake() || !navigator.wakeLock?.request || requestingScreenLock || (screenLock && !screenLock.released)) return;
+    const generation = screenLockGeneration;
+    requestingScreenLock = true;
+    try {
+      const lock = await navigator.wakeLock.request('screen');
+      // The browser may grant a request after the user exits or hides the page.
+      if (generation === screenLockGeneration && shouldKeepScreenAwake()) screenLock = lock;
+      else if (!lock.released) await lock.release();
+    } catch { /* Cooking Mode remains usable if the lock is denied. */ }
+    finally {
+      requestingScreenLock = false;
+      if (generation !== screenLockGeneration && shouldKeepScreenAwake()) void requestScreenLock();
+    }
+  };
+
   const setCookMode = (enabled) => {
     document.body.classList.toggle('cook-mode', enabled);
     const bar = document.querySelector('#cook-bar');
     if (bar) bar.hidden = !enabled;
-    if (enabled) window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (enabled) {
+      void requestScreenLock();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      void releaseScreenLock();
+    }
   };
+  document.addEventListener('visibilitychange', () => {
+    if (shouldKeepScreenAwake()) void requestScreenLock();
+    else void releaseScreenLock();
+  });
   document.querySelector('#cook-mode')?.addEventListener('click', () => setCookMode(true));
   document.querySelector('#exit-cook-mode')?.addEventListener('click', () => setCookMode(false));
   document.addEventListener('keydown', (event) => {
