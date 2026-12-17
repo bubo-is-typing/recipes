@@ -17,6 +17,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Desserts
 
+- [Pavés au chocolat — Chocolate Cake Squares](paves-au-chocolat.md) — Unknown creator (user-provided PDF)
 - [Spelt and Quark Apple Turnovers](spelt-quark-apple-turnovers.md) — Jelly12h
 - [Boiled-Egg Chocolate Pudding with Dates](boiled-egg-chocolate-pudding.md) — Ralston D'Souza (adapted from @eat.haga)
 - [Three-Ingredient Chocolate Mousse](three-ingredient-chocolate-mousse.md) — Matt West (recipe credit to @withdanielhan)
