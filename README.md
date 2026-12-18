@@ -43,6 +43,7 @@ Markdown recipes collected from videos and other sources.
 
 ## Savoury
 
+- [Skyr and Tuna Sheet-Pan Pizza](skyr-tuna-sheet-pan-pizza.md) — Jelly12h
 - [Roasted Carrot Ribbons with Soy-Maple Glaze](roasted-carrot-ribbons.md) — Charles Kim (Chef Fatty)
 - [Egg White Chicken Wrap with Creamy Dill Sauce](egg-white-chicken-wrap.md) — Madelaine Rascan
 - [Creamy Hummus](creamy-hummus.md) — Chef Mike (Detroit 75 Kitchen)
